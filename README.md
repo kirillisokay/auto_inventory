@@ -27,8 +27,6 @@ composer install
 cp .env.example .env
 php artisan key:generate
 touch database/auto_inventory.sqlite
-php artisan migrate --seed
-php artisan serve
 ```
 
 Run migrations and seed the database:
@@ -43,7 +41,7 @@ Start the backend server:
 php artisan serve
 ```
 
-The API will be available at http://localhost:8000.
+The API will be available at http://127.0.0.1:8000.
 
 ### Frontend
 
